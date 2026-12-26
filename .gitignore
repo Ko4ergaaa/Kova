@@ -1,0 +1,12 @@
+node_modules/
+dist/
+work/
+release/
+.env
+.env.*
+*.log
+*.pem
+*.key
+context.md
+spec.md
+todo.md
