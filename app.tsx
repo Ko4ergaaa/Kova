@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import {createRoot} from 'react-dom/client'
-import {Box,Compass,Heart,Settings,Search,ArrowUpRight,Download,Check,ImagePlus,RotateCcw,UserRound,Flame,List,LayoutGrid,ChevronRight,ChevronLeft,Layers,SlidersHorizontal,PackageOpen,Tag,ArrowDownWideNarrow,X} from 'lucide-react'
+import {Box,Compass,Heart,Settings,Search,ArrowUpRight,Download,Check,ImagePlus,RotateCcw,UserRound,List,LayoutGrid,ChevronRight,ChevronLeft,Layers,SlidersHorizontal,PackageOpen,Tag,ArrowDownWideNarrow,X} from 'lucide-react'
 import {Landscape} from './Landscape'
 import '@fontsource-variable/inter'
 import './style.css'
@@ -61,7 +61,7 @@ function App(){
  <aside>{icons.map((Icon,i)=><button key={i} title={pages[i]} className={page===i?'active':''} onClick={()=>go(i)}><Icon/></button>)}</aside>
  <main key={page}>
  <div className="heading"><h1>{['Сборки','Избранное','Оформление'][page]}</h1>
- {!page&&<><span className="source">Modrinth</span><button className="right" onClick={()=>window.launcher.open('curseforge')}><Flame/>CurseForge<ArrowUpRight/></button></>}
+ {!page&&<span className="source">Modrinth</span>}
  {page===1&&<>{saved.length}<div className="right">{view}</div></>}</div>
  {page===2?<><section>{bg?<img src={bg}/>:<Landscape/>}</section>
 <div className="panel"><h3>Цвет интерфейса</h3>

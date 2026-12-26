@@ -9,7 +9,7 @@ Search Modrinth by name, narrow the results by Minecraft version, loader or cate
 
 ## Current limits
 
-Selecting a pack opens its Modrinth page. The CurseForge button opens the official catalog in your browser. Built-in CurseForge search, pack installation, Microsoft sign-in and game launch are planned.
+Selecting a pack opens its Modrinth page. Pack installation, Microsoft sign-in and game launch are planned.
 
 ## Run on Windows
 

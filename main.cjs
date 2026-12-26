@@ -8,7 +8,6 @@ ipcMain.handle('catalog',async (_,{query,sort,filters,version,offset})=>{
   const json=await r.json(); return {total:json.total_hits,items:json.hits.map(p=>({id:p.project_id,title:p.title,author:p.author,icon:p.icon_url,downloads:p.downloads,description:p.description,tags:p.categories,followers:p.follows}))}
 })
 ipcMain.handle('open',(_,id)=>{
-  if(id==='curseforge') return shell.openExternal('https://www.curseforge.com/minecraft/search?class=modpacks')
   if(/^[a-zA-Z0-9]+$/.test(id)) return shell.openExternal('https://modrinth.com/modpack/'+id)
 })
 app.whenReady().then(()=>{
